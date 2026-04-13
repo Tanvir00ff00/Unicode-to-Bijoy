@@ -1,0 +1,16 @@
+# Build artifacts
+build/
+release/
+*.exe
+*.obj
+*.res
+*.pdb
+*.ilk
+
+# IDE / Editor folders
+.vscode/
+.vs/
+.claude/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake

@@ -1,0 +1,16 @@
+Unicode to Bijoy Converter
+Version 1.0.0
+Copyright (c) 2025
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software to use, copy, and distribute it for personal and educational
+purposes, subject to the following conditions:
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. THE AUTHOR
+SHALL NOT BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM
+THE USE OF THIS SOFTWARE.
+
+SutonnyMJ Font:
+The SutonnyMJ font included with this software is a product of Ananda Computers
+and is distributed under its own license terms. It is included for the purpose
+of previewing Bijoy-encoded Bengali text.
