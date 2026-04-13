@@ -71,7 +71,7 @@ VIAddVersionKey  "ProductVersion"   "${APP_VERSION}"
 VIAddVersionKey  "CompanyName"      "${APP_PUBLISHER}"
 VIAddVersionKey  "FileDescription"  "${APP_NAME} Installer"
 VIAddVersionKey  "FileVersion"      "${APP_VERSION}"
-VIAddVersionKey  "LegalCopyright"   "Copyright 2025 ${APP_PUBLISHER}"
+VIAddVersionKey  "LegalCopyright"   "Copyright 2026 ${APP_PUBLISHER}"
 
 ; ---- Install Section -----------------------------------------
 Section "MainSection" SEC_MAIN
